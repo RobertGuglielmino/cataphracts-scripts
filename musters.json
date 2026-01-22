@@ -1,0 +1,20 @@
+[
+  {
+    "stronghold": "Winterfell",
+    "channel_id": 1463243954509189244,
+    "guild_id": 1463243954052137095,
+    "user_id": 92345585536884736,
+    "started_at": "2026-01-22T00:09:44.745686",
+    "completes_at": "2026-01-22T00:09:49.745568",
+    "completed": false
+  },
+  {
+    "stronghold": "Winterfell",
+    "channel_id": 1463243954509189244,
+    "guild_id": 1463243954052137095,
+    "user_id": 160925007650750464,
+    "started_at": "2026-01-22T00:16:28.858795",
+    "completes_at": "2026-01-22T00:16:33.858308",
+    "completed": false
+  }
+]
